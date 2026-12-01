@@ -85,7 +85,7 @@
                       },
                       "spec": {
                         "editorMode": "code",
-                        "expr": "clamp_max(count_over_time(up{job=\"prometheus\"}[45s]), 1) or on() vector(0)",
+                        "expr": "max(clamp_max(count_over_time(up{job=\"prometheus\"}[45s]), 1)) or on() vector(0)",
                         "legendFormat": "Server up (metrics being recorded)",
                         "range": true,
                         "instant": false,
