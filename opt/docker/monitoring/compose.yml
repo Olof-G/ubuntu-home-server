@@ -1,7 +1,7 @@
 services:
 
   prometheus:
-    image: prom/prometheus:v3.16.0
+    image: prom/prometheus:v3.17.0
     container_name: prometheus
     restart: unless-stopped
 
@@ -39,7 +39,7 @@ services:
       - '/:/host:ro,rslave'
 
   blackbox-exporter:
-    image: prom/blackbox-exporter:v0.29.0
+    image: prom/blackbox-exporter:v0.30.0
     container_name: blackbox-exporter
     restart: unless-stopped
 
@@ -71,7 +71,7 @@ services:
       - '/dev/disk/:/dev/disk:ro'
 
   grafana:
-    image: grafana/grafana:13.3.2
+    image: grafana/grafana:13.4.1
     container_name: grafana
     restart: unless-stopped
 
